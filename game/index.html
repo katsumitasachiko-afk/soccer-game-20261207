@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#192936">
+  <meta name="description" content="An original six-a-side soccer final above the city. Pass, press, shoot and bring the roof down.">
+  <title>ROOFLIGHT RALLY — soccer above the city</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main aria-label="ROOFLIGHT RALLY soccer game">
+    <canvas id="match" width="1280" height="720" tabindex="0" aria-label="Soccer pitch. You control the amber Kiln Rovers." aria-describedby="controls"></canvas>
+    <p id="controls" class="sr-only">Move with WASD or arrows. Hold Shift to sprint. Tap X to pass, or click a point to pass there. Click an off-ball teammate or Tab to select a player. Tap or hold Space then release to shoot. Escape or P pauses. M mutes. R restarts at full time or while paused. Two sixty-second halves. Board rebounds keep the game flowing.</p>
+    <p id="announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+    <noscript>Enable JavaScript to play this Canvas soccer game.</noscript>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
